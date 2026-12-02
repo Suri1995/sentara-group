@@ -8,7 +8,7 @@ export const brand = {
   phoneRaw: "+918885988845",
   email: "info@sentaraprojects.com",
   addressHQ:
-    "5th Floor, GAR 71, Liberty Plaza, HMDA Layout Rd, Phase 2, Bhagayath, Uppal, Hyderabad, Telangana 500039",
+    "5th Floor, GAR 71, Liberty Place, HMDA Layout Rd, Phase 2, Bhagayath, Uppal, Hyderabad, Telangana 500039",
   directionsUrl:
     "https://www.google.com/maps/dir/?api=1&destination=17.385758,78.5539181&travelmode=driving",
 };
